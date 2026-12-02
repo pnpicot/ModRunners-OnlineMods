@@ -1,5 +1,5 @@
 {
-    "Serial": 58,
+    "Serial": 59,
     "Mods": [
         {
             "Id": "Essentials",
@@ -244,6 +244,11 @@
             "Id": "LobbyNotifier",
             "Version": "1.0.0",
             "Hash": "2b92a9cae55e21e0fa046554b88c2d5e7a10a900b9ef5b4e5b43cb1848527d76"
+        },
+        {
+            "Id": "SpeedVFX",
+            "Version": "1.0.0",
+            "Hash": "d20fa9c2f1eb1f91baa4ef861ede0d8888886d4e8113bcb86425b119930a6cb0"
         }
     ]
 }

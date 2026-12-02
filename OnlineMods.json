@@ -1,5 +1,5 @@
 {
-    "Serial": 57,
+    "Serial": 58,
     "Mods": [
         {
             "Id": "Essentials",
@@ -239,6 +239,11 @@
             "Id": "TextPopupsLib",
             "Version": "1.0.0",
             "Hash": "f715ba519c7d77d1877fea6ffbdcb86e62e3107557312ef046dbc4555d6fbc99"
+        },
+        {
+            "Id": "LobbyNotifier",
+            "Version": "1.0.0",
+            "Hash": "2b92a9cae55e21e0fa046554b88c2d5e7a10a900b9ef5b4e5b43cb1848527d76"
         }
     ]
 }

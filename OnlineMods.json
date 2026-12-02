@@ -1,5 +1,5 @@
 {
-    "Serial": 54,
+    "Serial": 55,
     "Mods": [
         {
             "Id": "Essentials",
@@ -223,6 +223,12 @@
             "Id": "LaunchSettings",
             "Version": "1.0.3",
             "Hash": "e9d7d0796cb5718e78583780924fe3ebbf4d956711a5e0751879f9277b71aed1"
+        },
+        {
+            "Id": "MovementPlayground",
+            "Version": "1.1.1",
+            "Hash": "d7bd7fc7687f1d77c9a29a8cd71236eff3d4f738f3c783eab684abc69e3e2102",
+            "Scope": "Modded"
         }
     ]
 }

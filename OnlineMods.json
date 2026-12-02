@@ -1,5 +1,5 @@
 {
-    "Serial": 50,
+    "Serial": 51,
     "Mods": [
         {
             "Id": "Essentials",
@@ -201,6 +201,12 @@
             "Id": "SpeedRunnersVoice",
             "Version": "1.0.0",
             "Hash": "5b91aa3b501ad1b61bc18f767edefad479555bf23e7c803e56a31173b4210936"
+        },
+        {
+            "Id": "TackleFlash",
+            "Version": "1.2.12",
+            "Hash": "f82b4e6acbfe52cd88e26af4cd8b77a5f3d95a7af2c50594887c7518fb0948c7",
+            "Scope": "Modded"
         }
     ]
 }

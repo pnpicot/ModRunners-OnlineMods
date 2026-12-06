@@ -1,5 +1,5 @@
 {
-    "Serial": 69,
+    "Serial": 70,
     "Mods": [
         {
             "Id": "Essentials",
@@ -300,6 +300,12 @@
             "Id": "ObjectColors",
             "Version": "1.0.0",
             "Hash": "92a51c20c39165cb5834698620ac10526653190bc47e4c62ccfec70ce12d9fae"
+        },
+        {
+            "Id": "MovementPlayground",
+            "Version": "1.1.2",
+            "Hash": "79009fdc8d89a1565f97d4ed1f16a0d6e6aae9ba2c286c80f87489e97be92341",
+            "Scope": "Modded"
         }
     ]
 }

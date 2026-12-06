@@ -1,5 +1,5 @@
 {
-    "Serial": 64,
+    "Serial": 65,
     "Mods": [
         {
             "Id": "Essentials",
@@ -275,6 +275,11 @@
             "Id": "TechsLib",
             "Version": "1.0.1",
             "Hash": "dec415c0c149dc9fdd0a26b3da6ca5d2772ce0caab556cbe3eee42d53ef536ba"
+        },
+        {
+            "Id": "LobbyNotifier",
+            "Version": "1.0.1",
+            "Hash": "06a41beafb66b0f060d8eb55837b0452b18867bcd25b42b21ff9bda803996484"
         }
     ]
 }

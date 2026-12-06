@@ -1,5 +1,5 @@
 {
-    "Serial": 63,
+    "Serial": 64,
     "Mods": [
         {
             "Id": "Essentials",
@@ -270,6 +270,11 @@
             "Id": "LaunchSettings",
             "Version": "1.0.4",
             "Hash": "ecb59f2046b42c0650d77444c0fa162612d49a7c4d020cc68d328107860e343c"
+        },
+        {
+            "Id": "TechsLib",
+            "Version": "1.0.1",
+            "Hash": "dec415c0c149dc9fdd0a26b3da6ca5d2772ce0caab556cbe3eee42d53ef536ba"
         }
     ]
 }

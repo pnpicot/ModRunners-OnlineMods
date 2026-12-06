@@ -1,5 +1,5 @@
 {
-    "Serial": 67,
+    "Serial": 68,
     "Mods": [
         {
             "Id": "Essentials",
@@ -290,6 +290,11 @@
             "Id": "SoundTweaks",
             "Version": "1.0.1",
             "Hash": "ac65ed2345030c8126ad20477bc01a360297afe3aa5317aee9621a6776afe6ec"
+        },
+        {
+            "Id": "SoloPractice",
+            "Version": "1.0.0",
+            "Hash": "df8e7eb2102b56e1685d82fac6d46474fc63132545198553ad33a45c6ed6161a"
         }
     ]
 }

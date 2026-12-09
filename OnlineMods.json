@@ -1,5 +1,5 @@
 {
-    "Serial": 71,
+    "Serial": 72,
     "Mods": [
         {
             "Id": "Essentials",
@@ -311,6 +311,12 @@
             "Id": "TextPopupsLib",
             "Version": "1.0.0",
             "Hash": "59e1c91f386cffcd10482f4757ff13fb035821abeebbc9767efb1bfe89062051"
+        },
+        {
+            "Id": "TackleFlash",
+            "Version": "1.3.12",
+            "Hash": "7478226b065cb719a6b9350fe78b570ac20310c84a789a69129ad9341b225629",
+            "Scope": "Modded"
         }
     ]
 }

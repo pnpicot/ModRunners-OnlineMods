@@ -1,5 +1,5 @@
 {
-    "Serial": 78,
+    "Serial": 79,
     "Mods": [
         {
             "Id": "Essentials",
@@ -347,6 +347,11 @@
             "Id": "Essentials",
             "Version": "1.6.0",
             "Hash": "646fe310bed5d4c081266fcd804beacca9d19c1b73a2914b19eac0718959d502"
+        },
+        {
+            "Id": "SoloPractice",
+            "Version": "1.1.0",
+            "Hash": "508cdc325074d88d8f38cf19a9d1c11eb268723f7979c4c67cf3d56a690856ed"
         }
     ]
 }

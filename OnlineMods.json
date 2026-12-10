@@ -1,5 +1,5 @@
 {
-    "Serial": 85,
+    "Serial": 86,
     "Mods": [
         {
             "Id": "Essentials",
@@ -384,6 +384,11 @@
             "Id": "TechsLib",
             "Version": "1.0.1",
             "Hash": "0d3aa74ba781e98af33e46c386591449c19a6bb3f18e82abe08839355f97ed26"
+        },
+        {
+            "Id": "TextPopupsLib",
+            "Version": "1.0.0",
+            "Hash": "0426397934a829c2876669a7948a834cdceed231003693c8a4b06647129a3ac2"
         }
     ]
 }

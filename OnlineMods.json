@@ -1,5 +1,5 @@
 {
-    "Serial": 75,
+    "Serial": 76,
     "Mods": [
         {
             "Id": "Essentials",
@@ -332,6 +332,11 @@
             "Id": "EliminationFeed",
             "Version": "1.0.1",
             "Hash": "19f09e5dcf6dfdcb2cbab43e974d08943ede5be23bf2cae0678fca33b96c2049"
+        },
+        {
+            "Id": "AltTabTools",
+            "Version": "1.0.1",
+            "Hash": "d144b62edc1cf84e0974d596fb454344a36378f23cd614939da60248a3d97077"
         }
     ]
 }

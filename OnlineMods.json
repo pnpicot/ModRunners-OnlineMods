@@ -1,5 +1,5 @@
 {
-    "Serial": 81,
+    "Serial": 82,
     "Mods": [
         {
             "Id": "Essentials",
@@ -362,6 +362,12 @@
             "Id": "SoundTweaks",
             "Version": "1.1.0",
             "Hash": "744c93deba82da3d923e3a23c06f3c3b438b485d8e20febd7ee376122d6992f9"
+        },
+        {
+            "Id": "MorePlayers",
+            "Version": "1.1.1",
+            "Hash": "99524fbb8e8e61584d3dc544603c42efc3adf7acae18b57e73a46c46623fcbf8",
+            "Scope": "Modded"
         }
     ]
 }

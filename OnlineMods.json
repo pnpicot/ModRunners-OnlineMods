@@ -1,5 +1,5 @@
 {
-    "Serial": 77,
+    "Serial": 78,
     "Mods": [
         {
             "Id": "Essentials",
@@ -342,6 +342,11 @@
             "Id": "MatchHistory",
             "Version": "1.0.1",
             "Hash": "f0d8fd070dd0e70160c6fcd39842d5118896f0dc87770037d040977fc23ade00"
+        },
+        {
+            "Id": "Essentials",
+            "Version": "1.6.0",
+            "Hash": "646fe310bed5d4c081266fcd804beacca9d19c1b73a2914b19eac0718959d502"
         }
     ]
 }

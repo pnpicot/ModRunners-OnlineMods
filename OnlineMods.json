@@ -1,5 +1,5 @@
 {
-    "Serial": 86,
+    "Serial": 87,
     "Mods": [
         {
             "Id": "Essentials",
@@ -389,6 +389,11 @@
             "Id": "TextPopupsLib",
             "Version": "1.0.0",
             "Hash": "0426397934a829c2876669a7948a834cdceed231003693c8a4b06647129a3ac2"
+        },
+        {
+            "Id": "SpeedVFX",
+            "Version": "1.0.1",
+            "Hash": "ea3f91c883224050e394840606fc8c05ce8514721d853e900acc7d4560e26cf1"
         }
     ]
 }

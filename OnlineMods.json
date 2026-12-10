@@ -1,5 +1,5 @@
 {
-    "Serial": 73,
+    "Serial": 74,
     "Mods": [
         {
             "Id": "Essentials",
@@ -322,6 +322,11 @@
             "Id": "SpeedRunnersVoice",
             "Version": "1.1.0",
             "Hash": "baccd0c60e99226790fc09b3f85a7c81adfd00d335d2d2c197e8d4be7e26349d"
+        },
+        {
+            "Id": "FavoriteMaps",
+            "Version": "1.0.1",
+            "Hash": "0c1ae54c2578846a416bd58eed97e6edfd803ad521be70474110a3d50873bc34"
         }
     ]
 }

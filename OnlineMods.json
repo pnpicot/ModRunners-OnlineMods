@@ -1,5 +1,5 @@
 {
-    "Serial": 88,
+    "Serial": 89,
     "Mods": [
         {
             "Id": "Essentials",
@@ -399,6 +399,12 @@
             "Id": "ObjectColors",
             "Version": "1.0.0",
             "Hash": "503c2b249568e7b79988f1078550404a3ad0b8c6bc2dd4e6525673b42c217e6f"
+        },
+        {
+            "Id": "ItemRush",
+            "Version": "1.0.1",
+            "Hash": "301e1600aee441824977d1f45138c8b14400463d46932339a3760477ed6179b3",
+            "Scope": "Modded"
         }
     ]
 }

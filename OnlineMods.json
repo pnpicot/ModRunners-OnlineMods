@@ -1,5 +1,5 @@
 {
-    "Serial": 79,
+    "Serial": 80,
     "Mods": [
         {
             "Id": "Essentials",
@@ -352,6 +352,11 @@
             "Id": "SoloPractice",
             "Version": "1.1.0",
             "Hash": "508cdc325074d88d8f38cf19a9d1c11eb268723f7979c4c67cf3d56a690856ed"
+        },
+        {
+            "Id": "LobbyNotifier",
+            "Version": "1.1.0",
+            "Hash": "d41f21e8b8e1d89e10b25f2f5d2299ca20775cb2609a9f5253239577d4d5b1a0"
         }
     ]
 }

@@ -1,5 +1,5 @@
 {
-    "Serial": 99,
+    "Serial": 100,
     "Mods": [
         {
             "Id": "Essentials",
@@ -455,6 +455,11 @@
             "Id": "ObjectColors",
             "Version": "1.0.0",
             "Hash": "f4c43925d0678bfb98b78e46a0f2a46305b7501acbf46073fa337e033424ca60"
+        },
+        {
+            "Id": "FavoriteMaps",
+            "Version": "1.0.1",
+            "Hash": "dfc4c4722bbc49808383e01e48044bb31a804eb064167fe8bc810d09542f0328"
         }
     ]
 }

@@ -1,5 +1,5 @@
 {
-    "Serial": 102,
+    "Serial": 103,
     "Mods": [
         {
             "Id": "Essentials",
@@ -470,6 +470,11 @@
             "Id": "AltTabTools",
             "Version": "1.0.1",
             "Hash": "a2e54798784bde18be953e6fc3da745588f495ad7fda09b787981c7a047c32e6"
+        },
+        {
+            "Id": "MatchHistory",
+            "Version": "1.0.1",
+            "Hash": "7e52927f2d7713829e29111c63053b6c7a51d43ce1b5149ad0edf7316101acb2"
         }
     ]
 }

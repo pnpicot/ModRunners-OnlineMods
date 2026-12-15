@@ -1,5 +1,5 @@
 {
-    "Serial": 91,
+    "Serial": 92,
     "Mods": [
         {
             "Id": "Essentials",
@@ -415,6 +415,11 @@
             "Id": "SoloPractice",
             "Version": "1.2.0",
             "Hash": "062cc69ef114db50b94ba855322a9e524f4b0904b76199f30efa651206a96749"
+        },
+        {
+            "Id": "SpeedVFX",
+            "Version": "1.0.2",
+            "Hash": "6197da912fb47e9c042c8be6cd0d97f9bfd3c09c08c0b0eaa7a168d3b687b11f"
         }
     ]
 }

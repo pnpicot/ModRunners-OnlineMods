@@ -1,5 +1,5 @@
 {
-    "Serial": 92,
+    "Serial": 93,
     "Mods": [
         {
             "Id": "Essentials",
@@ -420,6 +420,11 @@
             "Id": "SpeedVFX",
             "Version": "1.0.2",
             "Hash": "6197da912fb47e9c042c8be6cd0d97f9bfd3c09c08c0b0eaa7a168d3b687b11f"
+        },
+        {
+            "Id": "LockedSkins",
+            "Version": "1.0.0",
+            "Hash": "e01d32e0f3499579c50f91a6aa985e24df867d462f169921afa6af208749d4e6"
         }
     ]
 }

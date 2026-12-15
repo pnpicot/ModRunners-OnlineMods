@@ -1,5 +1,5 @@
 {
-    "Serial": 97,
+    "Serial": 98,
     "Mods": [
         {
             "Id": "Essentials",
@@ -445,6 +445,11 @@
             "Id": "LobbyNotifier",
             "Version": "1.1.0",
             "Hash": "29d37e93e6478cae07245f21e95aaac09ba7f758654ec03756f30aead22815f9"
+        },
+        {
+            "Id": "SoundTweaks",
+            "Version": "1.1.0",
+            "Hash": "b3a0ed12914acf62a2277fcbbae96536a5a9ece8eaac9596df4fb36d944a0420"
         }
     ]
 }

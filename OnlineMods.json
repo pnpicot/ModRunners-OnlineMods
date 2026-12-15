@@ -1,5 +1,5 @@
 {
-    "Serial": 98,
+    "Serial": 99,
     "Mods": [
         {
             "Id": "Essentials",
@@ -450,6 +450,11 @@
             "Id": "SoundTweaks",
             "Version": "1.1.0",
             "Hash": "b3a0ed12914acf62a2277fcbbae96536a5a9ece8eaac9596df4fb36d944a0420"
+        },
+        {
+            "Id": "ObjectColors",
+            "Version": "1.0.0",
+            "Hash": "f4c43925d0678bfb98b78e46a0f2a46305b7501acbf46073fa337e033424ca60"
         }
     ]
 }

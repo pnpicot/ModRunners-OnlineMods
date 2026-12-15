@@ -1,5 +1,5 @@
 {
-    "Serial": 93,
+    "Serial": 94,
     "Mods": [
         {
             "Id": "Essentials",
@@ -425,6 +425,11 @@
             "Id": "LockedSkins",
             "Version": "1.0.0",
             "Hash": "e01d32e0f3499579c50f91a6aa985e24df867d462f169921afa6af208749d4e6"
+        },
+        {
+            "Id": "LaunchSettings",
+            "Version": "1.0.4",
+            "Hash": "b9a58a828b4f5eb48e500acbde2220f8031ce01f598053e365c23f4e35392600"
         }
     ]
 }

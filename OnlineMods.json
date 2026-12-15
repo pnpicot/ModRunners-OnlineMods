@@ -1,5 +1,5 @@
 {
-    "Serial": 100,
+    "Serial": 101,
     "Mods": [
         {
             "Id": "Essentials",
@@ -460,6 +460,11 @@
             "Id": "FavoriteMaps",
             "Version": "1.0.1",
             "Hash": "dfc4c4722bbc49808383e01e48044bb31a804eb064167fe8bc810d09542f0328"
+        },
+        {
+            "Id": "EliminationFeed",
+            "Version": "1.0.1",
+            "Hash": "36bb0ea8528cee1f030a79b2c781df0a30490e048791c0d43987d0764fcdf301"
         }
     ]
 }

@@ -1,5 +1,5 @@
 {
-    "Serial": 110,
+    "Serial": 111,
     "Mods": [
         {
             "Id": "Essentials",
@@ -511,6 +511,11 @@
             "Id": "SpeedVFX",
             "Version": "1.0.2",
             "Hash": "21466e456d1f39bfad3ef025c36b847e386a8b67e97ff21099e813d0ac871d14"
+        },
+        {
+            "Id": "SoundTweaks",
+            "Version": "1.1.0",
+            "Hash": "06230ba778ec6c53f90f4c71fc5bf81a1bdce19a1d834309705d957c6d2b8d5d"
         }
     ]
 }

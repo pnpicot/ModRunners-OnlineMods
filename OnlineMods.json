@@ -1,5 +1,5 @@
 {
-    "Serial": 117,
+    "Serial": 118,
     "Mods": [
         {
             "Id": "Essentials",
@@ -546,6 +546,11 @@
             "Id": "MatchHistory",
             "Version": "1.0.1",
             "Hash": "a0525be7552e89c9e1a1e57388345a33fa85143b36d12d7b42bb9d47f982deb7"
+        },
+        {
+            "Id": "LockedSkins",
+            "Version": "1.0.0",
+            "Hash": "dc65bf1771629012f44e3e334031be5a7a2ab53cc7d80158fd9b303313b0f20e"
         }
     ]
 }
